@@ -1,10 +1,14 @@
-## Computer Science Student
+## Undergraduate in Computer Science
 
-Professional in the computacion field, passionate about technology, as well as deeply interested in the worlds of soccer and eSports.
+With solid knowledge in the areas of Software Support and Development, I have experience with different technologies and programming languages, such as Python, C#, and .NET, as well as extensive work with Oracle and PostgreSQL databases.
 
-## [PT-BR] Estudante de Ciência da Computação
+In parallel with my technical work, I also engage as a scientific research intern, focusing on optimizations for the AV1 video codec. In this context, I seek solutions to improve video compression efficiency.
 
-Profissional na área da computação, apaixonado por tecnologia, bem como um interesse profundo pelo mundo do futebol e dos eSports.
+## [PT-BR] Graduando em Ciência da Computação
+
+Possuo um sólido conhecimento nas áreas de Suporte e Desenvolvimento de Software. Minha trajetória profissional inclui atuação com diferentes tecnologias e linguagens de programação, como Python, C# e .NET, além de ampla vivência com bancos de dados Oracle e PostgreSQL.
+
+Paralelamente à atuação técnica, desenvolvo atividades como bolsista de iniciação científica, com foco em otimizações para o codec de vídeo AV1. Nesse contexto, busco soluções para melhorar a eficiência da compressão de vídeo.
 
 ##
 <div>
